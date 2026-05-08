@@ -1,0 +1,15 @@
+Automatización de backups - Laboratorio 5
+
+Entrada cron configurada:
+
+0 2 * * * /home/facundo/Lab05-BasesDatos-SO-Facundo/scripts/backup_general.sh >> /home/facundo/Lab05-BasesDatos-SO-Facundo/backups/cron_backup.log 2>&1
+
+Significado:
+- Minuto: 0
+- Hora: 2
+- Día del mes: todos
+- Mes: todos
+- Día de la semana: todos
+
+La tarea ejecuta diariamente el script backup_general.sh a las 02:00.
+La salida estándar y los errores se guardan en backups/cron_backup.log.

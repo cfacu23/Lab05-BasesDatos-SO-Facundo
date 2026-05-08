@@ -1,0 +1,27 @@
+# ==========================
+# Credenciales y claves
+# ==========================
+docker/.env
+*.pem
+*.key
+
+# ==========================
+# Backups generados automáticamente
+# ==========================
+backups/*
+!backups/.gitkeep
+
+# ==========================
+# Logs
+# ==========================
+*.log
+
+# ==========================
+# Archivos temporales
+# ==========================
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.swp
+*~

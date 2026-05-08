@@ -1,0 +1,20 @@
+FLUSHDB
+SET estudiante:1 "Facundo Rodriguez"
+GET estudiante:1
+SETEX cache:token 60 "token_temporal_lab05"
+GET cache:token
+TTL cache:token
+SET visitas 0
+INCR visitas
+INCR visitas
+GET visitas
+SET sesion:facundo "activa"
+EXPIRE sesion:facundo 120
+TTL sesion:facundo
+LPUSH tareas "backup_mysql"
+LPUSH tareas "backup_postgres"
+LPUSH tareas "backup_mongo"
+LRANGE tareas 0 -1
+HSET usuario:1 nombre "Facundo Rodriguez" carrera "Licenciatura en Informatica" ciudad "Maldonado"
+HGETALL usuario:1
+KEYS *
